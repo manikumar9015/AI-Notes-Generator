@@ -1,7 +1,7 @@
 // frontend/src/App.jsx
-import { GoogleLogin } from '@react-oauth/google';
 import { jwtDecode } from "jwt-decode";
 import { useState, useEffect } from 'react';
+import Login from './components/Login';
 import UploadManager from './components/UploadManager';
 import QuestionInput from './components/QuestionInput';
 import NotePreview from './components/NotePreview';
@@ -231,18 +231,7 @@ function App() {
       </header>
 
       {!user ? (
-        <div className="flex flex-col items-center justify-center mt-24">
-          <div className="p-12 bg-white dark:bg-gray-800 shadow-2xl rounded-2xl border border-slate-100 dark:border-gray-700 text-center max-w-md w-full transition-colors">
-            <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 mx-auto">
-              <span className="text-3xl">📚</span>
-            </div>
-            <h2 className="text-3xl font-bold mb-3 text-slate-800 dark:text-white">Welcome Back</h2>
-            <p className="mb-8 text-slate-500 dark:text-gray-400 text-lg">Sign in to generate your AI-powered study notes.</p>
-            <div className="flex justify-center">
-              <GoogleLogin onSuccess={handleSuccess} onError={() => console.log('Login Failed')} />
-            </div>
-          </div>
-        </div>
+        <Login onSuccess={handleSuccess} />
       ) : (
         <div className="flex-1 flex gap-0 h-full overflow-hidden" style={{ cursor: isResizing ? 'col-resize' : 'default' }}>
           
