@@ -1,0 +1,39 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# Database & Caching
+motor  # AsyncIO MongoDB driver
+redis
+
+# Rate Limiting
+fastapi-limiter
+
+# Google Authentication & AI
+google-auth
+google-auth-oauthlib
+requests
+
+# LangChain & RAG
+langchain
+langchain-core
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+chromadb
+
+# PDF Processing
+pypdf
+markdown
+playwright
+
+# Cloud Storage
+cloudinary
+
+# Web Search
+duckduckgo-search
+
+# Windows Async Compatibility
+nest-asyncio
